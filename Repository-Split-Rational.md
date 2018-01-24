@@ -9,7 +9,7 @@ A fresh clone (`git clone --depth 1 git@github.com:nasa/Common-Metadata-Reposito
 * Files: ~3,200
 * LoC: ~643,000 (this includes everything in the repo)
 
-For a Clojure project this is quite large. For big changes, we can have pull requests with *very* large diffs. This makes things hard on the reviewers and the tendency to lose one's concentration is much greater for those.
+For a Clojure project this is quite large. For big changes, we can have pull requests with *very* large diffs. This makes things hard on the reviewers and the tendency to lose one's concentration is much greater for those. Lack of discipline and moments of laziness can also result in a proliferation of unrelated commits/file changes making it into a branch.
 
 #### A Dependencies View
 
