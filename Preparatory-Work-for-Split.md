@@ -6,6 +6,7 @@ Before making a repository split, it would be good to have a clear mental model 
 
 Problems:
  * TBD
+
 Solutions (as concrete tasks):
  * TBD
 
