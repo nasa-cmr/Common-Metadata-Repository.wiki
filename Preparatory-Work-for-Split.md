@@ -35,7 +35,7 @@ Rather, these are all mixed up in a combination of top-level `lein` aliases and 
  * Create a new `cmr` script that will act as the source of truth for all CMR CLI tasks/operations
    * This script will be the new home for current bash scripts as well as wrap our `lein` aliases (when the JVM is needed)
 docs on how to use
- * Propose [[Command and Sub-command structure for CMR CLI]]
+ * Propose [[Command and Subcommand structure for CMR CLI]]
    * Ensure that the new `cmr` tool distinguishes between dev, build, CI/CD, and deployments tasks
  * Move existing bash scripts into the appropriate top-level locations (organized according to the agreed upon command structure) and then source these in `bin/cmr`
  * Create a Bash auto-completion file for the newly available `cmr` script and its subcommands and update 
