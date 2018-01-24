@@ -28,7 +28,7 @@ Rather, these are all mixed up in a combination of top-level `lein` aliases and 
 
  * There are many CMR scripts, some with duplicate functionality (and subsequent bit rot)
  * Most of these are in `dev-system/support` but not all of them relate to a development system
- * 
+ * We are lacking a clear home for new scripting functionality
 
 #### Solutions
 
