@@ -42,7 +42,7 @@ They encompass the following areas:
 
 These could be further grouped as the following:
 
-* setup, build, run, test, deploy
+* setup, build, install, run, test, deploy
 
 The last one, as represented by the NGAP scripts, probably shouldn't be included ...
 
@@ -99,4 +99,51 @@ This is for top-level only, from the main `project.clj` file:
 ```
 
 As with the scripts, all of these can be classed according to the same general groups:
- * setup, build, run, test, deploy
+ * setup, build, install, run, test, deploy
+
+## Commands
+
+With that, we're looking at the following command/subcommand structure:
+
+```
+$ cmr setup local
+$ cmr setup db
+```
+```
+$ cmr build jars
+$ cmr build docker [all]
+$ cmr build docker <app>|all
+$ cmr build uberdocker
+```
+```
+$ cmr install jars
+```
+```
+$ cmr run [all]
+$ cmr run <app>
+$ cmr run docker <app>|all
+$ cmr run uberdocker
+$ cmr run local marvel
+$ cmr run local sqs-sns
+```
+```
+$ cmr stop [all]
+$ cmr stop <app>
+$ cmr stop docker <app>|all
+$ cmr stop uberdocker
+$ cmr stop local marvel
+$ cmr stop local sqs-sns
+```
+```
+$ cmr test [all]
+$ cmr test unit
+$ cmr test integration
+```
+
+Additionally, we should support:
+
+```
+$ cmr git* (e.g., cmr git tag, cmr git log-latest, etc.)
+$ cmr help
+$ cmr version
+```
