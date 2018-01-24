@@ -4,21 +4,24 @@ Currently, the CMR suite of libraries and applications is combined into a single
 
 #### A Physical View
 
-A fresh clone has the following stats:
+A fresh clone (`git clone --depth 1 git@github.com:nasa/Common-Metadata-Repository.git`) has the following stats:
 
-* TBD
+* Files: ~3,200
+* LoC: ~643,000 (this includes everything in the repo)
 
-#### A Mental View
-
-TBD
-
-(notes about the current tendency to treat CMR as a black box, try-it-till-it-works, a hybrid services/library usage approach, not working with CMR as it is deployed in production, no accumulated experiences by most of dev team for running CMR as independent services and troubleshooting of related issues, etc.)
+For a Clojure project this is quite large. For big changes, we can have pull requests with *very* large diffs. This makes things hard on the reviewers and the tendency to lose one's concentration is much greater for those.
 
 #### A Dependencies View
 
 TBD
 
 (notes about cyclic dependencies, hybrid services + library internal usage of CMR components, issues resulting in difficulties for using as separate components)
+
+#### A Mental View
+
+TBD
+
+(notes about the current tendency to treat CMR as a black box, try-it-till-it-works, a hybrid services/library usage approach, not working with CMR as it is deployed in production, no accumulated experiences by most of dev team for running CMR as independent services and troubleshooting of related issues, etc.)
 
 ## Splitting the Repos
 
