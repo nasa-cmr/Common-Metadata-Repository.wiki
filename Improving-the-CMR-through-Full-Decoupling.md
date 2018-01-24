@@ -12,7 +12,7 @@ The biggest problem we have identified in the CMR is a tight coupling of CMR com
 * Long development times of new features (e.g., concepts) where non-service dependencies are scattered across multiple CMR libraries and applications (note, however, this is not the sole issue preventing rapid feature implementation)
 * The continued presence of unused, out-dated CMR-specific libraries and applications
 
-## Recommendations
+## Recommended Solutions
 
 The following works would address all of these. The are intended to be a representation of a solution set, not the final or only possible solutions:
 
