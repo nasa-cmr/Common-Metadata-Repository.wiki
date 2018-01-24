@@ -1,0 +1,7 @@
+The official public CMR wiki is at the following location:
+ * https://wiki.earthdata.nasa.gov/display/CMR/Common+Metadata+Repository+Home
+
+The wiki pages you see here in this repo on Github are for experimental, Github-specific development purposes only. They include the following:
+
+* [[Repository Split Rational]]
+* [[Developing in CMR with Split Repositories]]
