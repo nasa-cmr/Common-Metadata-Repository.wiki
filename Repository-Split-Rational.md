@@ -1,6 +1,6 @@
 ## Introduction
 
-Currently, the CMR suite of libraries and applications is combined into a single, monolithic repository. 
+Currently, the CMR suite of libraries and applications is combined into a single, monolithic repository. As a result we, the CMR developers tend to treat the CMR codebase as an indivisible whole, rather than a collections of decoupled components. This page describes the motivation for addressing this, which is only one of several contributing factors keeping CMR components too tightly coupled.
 
 #### A Physical View
 
