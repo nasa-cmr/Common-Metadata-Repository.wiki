@@ -19,7 +19,13 @@ There are historic reasons for this (I believe dating back to a pre-micro-servic
 
 #### A Mental View
 
-TBD
+This view is actually the most important one: most coding happens in the mind of the developer and all debugging does. Large, complex software projects are especially susceptible to bit rot and code degradation precisely because one cannot maintain an accurate mental model of the system and all its interconnections.
+
+All of us on the CMR team thus suffer from the tendency to treat the CMR as a black box, excepting the one bit that we are working on at a given time. While a services-based approach can support such thinking, the CMR is still currently a hybrid system where some aspects of it are woven throughout the codebase, disregarding service boundaries.
+
+Even if we were magically able to convert to a 100% services-based approach tomorrow, by having all the code in the same repo, we would most likely eventually introducing accidental close coupling between components. All it would take is a bad day of over-worked developers or core members of the team not being present for a review, etc. Libraries and applications in separate repositories protect against such behaviours and accidents.
+
+Another mental model most CMR developers currently lack is the operational one: how CMR is deployed in production, how the services interact, the types of issues that arise in such a distribute system. MORE TBD.
 
 (notes about the current tendency to treat CMR as a black box, try-it-till-it-works, a hybrid services/library usage approach, not working with CMR as it is deployed in production, no accumulated experiences by most of dev team for running CMR as independent services and troubleshooting of related issues, etc.)
 
