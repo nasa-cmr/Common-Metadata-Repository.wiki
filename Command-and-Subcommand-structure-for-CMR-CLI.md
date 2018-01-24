@@ -138,6 +138,8 @@ $ cmr stop local sqs-sns
 $ cmr test [all]
 $ cmr test unit
 $ cmr test integration
+$ cmr test deps
+$ cmr test lint
 ```
 
 Additionally, we should support:
