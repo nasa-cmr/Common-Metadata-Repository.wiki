@@ -13,9 +13,9 @@ For a Clojure project this is quite large. For big changes, we can have pull req
 
 #### A Dependencies View
 
-TBD
+When using CMR components from third-party project or when trying to start up a local CMR instance without using the bundled `dev-system` project, one may run across situations where a CMR component cannot be used without another component, even when there is no obvious dependency upon that component. Furthermore, when examining CMR system startup, there are early-starting components that depend upon later-starting components, causing cyclic dependencies.
 
-(notes about cyclic dependencies, hybrid services + library internal usage of CMR components, issues resulting in difficulties for using as separate components)
+There are historic reasons for this (I believe dating back to a pre-micro-services-based approach), but the ability to fix them has been inhibited by other conditions in the CMR, namely the hybrid mix of a services-based approach and a `.jar`-file-loading, library-based approach. Moving to a split set of repositories will provide supporting conditions for ultimately disentangling our rather complicated dependency tree.
 
 #### A Mental View
 
