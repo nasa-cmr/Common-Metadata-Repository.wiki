@@ -116,7 +116,9 @@ $ cmr build docker <app>|all
 $ cmr build uberdocker
 ```
 ```
+$ cmr install [all]
 $ cmr install jars
+$ cmr install docs
 ```
 ```
 $ cmr run [all]
