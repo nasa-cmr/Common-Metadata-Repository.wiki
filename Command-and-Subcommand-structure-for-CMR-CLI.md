@@ -45,3 +45,58 @@ These could be further grouped as the following:
 * setup, build, run, test, deploy
 
 The last one, as represented by the NGAP scripts, probably shouldn't be included ...
+
+## Taxonomy for Current `lein` Aliases
+
+This is for top-level only, from the main `project.clj` file:
+
+```clj
+    "kibit"
+      ["modules" "kibit"]
+    "eastwood"
+      ["modules" "eastwood"]
+    "lint"
+      ["modules" "lint"]
+    "check-deps"
+      ["modules" "check-deps"]
+    "deps-tree-conflicts"
+      ["modules" "deps" ":tree"]
+    "generate-static"
+      ["modules" "generate-static"]
+    "start-sqs-sns"
+      ["shell"
+       "dev-system/support/start-local-sqs-sns.sh"]
+    "stop-sqs-sns"
+      ["shell"
+       "dev-system/support/stop-local-sqs-sns.sh"]
+    "restart-sqs-sns"
+      ["do"
+        ["stop-sqs-sns"]
+        ["start-sqs-sns"]]
+    "repl"
+      ["shell"
+       "echo" "You need to be in the `dev-system` directory for that."]
+    "test"
+      ["modules" "test-out"]
+    ;; Install tasks using up-stream .jar repos
+    "install-no-clean!"
+      ["modules" "do" "clean," "install,"]
+    "install!"
+      ["modules" "do" "clean," "install," "clean"]
+    "install-with-content-no-clean!"
+      ["modules" "do" "clean," "install," "generate-static,"]
+    "install-with-content!"
+      ["modules" "do" "clean," "install," "generate-static," "clean"]
+    ;; Install tasks using nexus .jar repos proxy
+    "internal-install-no-clean!"
+      ["modules" "with-profile" "+internal-repos" "do" "clean," "install,"]
+    "internal-install!"
+      ["modules" "with-profile" "+internal-repos" "do" "clean," "install," "clean"]
+    "internal-install-with-content-no-clean!"
+      ["modules" "with-profile" "+internal-repos" "do" "clean," "install," "generate-static,"]
+    "internal-install-with-content!"
+      ["modules" "with-profile" "+internal-repos" "do" "clean," "install," "generate-static," "clean"]})
+```
+
+As with the scripts, all of these can be classed according to the same general groups:
+ * setup, build, run, test, deploy
